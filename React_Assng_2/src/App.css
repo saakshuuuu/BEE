@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f5f6f8; color: #222; font-family: Arial, sans-serif; line-height: 1.5; }
+.container { max-width: 850px; margin: 32px auto; padding: 24px; background: white; border: 1px solid #ddd; border-radius: 12px; }
+h1 { font-size: 26px; margin: 0; } h2 { font-size: 19px; margin-top: 24px; }
+.subtitle, footer { color: #666; font-size: 14px; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0; }
+button { border: 0; border-radius: 7px; padding: 10px 14px; font-weight: bold; cursor: pointer; }
+button:disabled { opacity: .55; cursor: wait; } button:focus-visible { outline: 2px solid #222; outline-offset: 3px; }
+.fetch { background: #dbeafe; color: #1d4ed8; } .add { background: #dcfce7; color: #166534; }
+.update { background: #ffedd5; color: #9a3412; } .delete { background: #fee2e2; color: #b91c1c; }
+.success { color: #166534; } .error { color: #b91c1c; }
+.product { border-top: 1px solid #e5e7eb; padding: 12px 0; overflow-wrap: anywhere; }
+.product p { margin: 8px 0; } footer { margin-top: 18px; }
+@media (max-width: 600px) { .container { margin: 12px; padding: 16px; } }
